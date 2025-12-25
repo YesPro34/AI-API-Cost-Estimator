@@ -1,6 +1,6 @@
 import { Controller, Get } from '@nestjs/common';
 
-@Controller('health')
+@Controller('ping')
 export class HealthController {
   @Get()
   check() {

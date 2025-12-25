@@ -29,7 +29,7 @@ export class AppController {
         },
         health: {
           method: 'GET',
-          path: '/health',
+          path: '/ping',
           description: 'Check API health status',
         },
       },
